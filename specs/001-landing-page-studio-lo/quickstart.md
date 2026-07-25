@@ -3,13 +3,12 @@
 ## Pré-requisitos
 
 - Node.js e npm já instalados (verificado: Node v24, npm 11).
-- Dependências já instaladas em `my-project/` (`npm install` executado
+- Dependências já instaladas na raiz do repo (`npm install` executado
   anteriormente na Setup do projeto).
 
 ## Rodar em desenvolvimento
 
 ```bash
-cd my-project
 npm run dev
 ```
 

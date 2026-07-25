@@ -145,7 +145,7 @@ listado tem uma descrição breve e compreensível.
 - O conteúdo do link `https://share.google/JogBuS8MJxtHcfYks` ("insight do Google")
   não pôde ser recuperado (a página exige JavaScript/sessão e não expõe conteúdo
   estático). A especificação usa como fonte principal as imagens do estúdio
-  (`my-project/src/assets/studio1.jpeg`, `studio2.jpeg`, `studio3.jpeg`), que contêm
+  (`src/assets/studio1.jpeg`, `studio2.jpeg`, `studio3.jpeg`), que contêm
   nome, serviços, diferenciais, registros profissionais e contatos reais do negócio.
 - Nome do estúdio, serviços, diferenciais (atendimento a lesionados/idosos/autistas),
   registros (CREF:173649-G/SP, CNPJ:50210630/0001-69) e contatos (WhatsApp

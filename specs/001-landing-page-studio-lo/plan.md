@@ -67,7 +67,7 @@ genérico e sirva ao objetivo de negócio (agendar clientes), não só de "exist
 
 ## Technical Context
 
-**Language/Version**: TypeScript ~6.0 (strict, já configurado em `my-project/tsconfig.app.json`)
+**Language/Version**: TypeScript ~6.0 (strict, já configurado em `tsconfig.app.json`)
 
 **Primary Dependencies**: React 19, Vite 8, `@vitejs/plugin-react`; sem novas
 dependências de estilização ou animação (ver Decisões Confirmadas #1–#2). Lint via
@@ -127,7 +127,7 @@ specs/[###-feature]/
 ### Source Code (repository root)
 
 ```text
-my-project/
+(raiz do repo)
 ├── src/
 │   ├── main.tsx
 │   ├── App.tsx
@@ -156,11 +156,13 @@ my-project/
 └── vite.config.ts / tsconfig.*.json / package.json      # já existentes
 ```
 
-**Structure Decision**: Projeto único (Opção 1, sem backend). `my-project/` já é o
-frontend Vite+React+TS inicializado; a feature adiciona `content/`, `styles/`,
-`hooks/` e `components/` dentro do `src/` existente. Sem diretório `tests/`
-separado — o único teste (`useInView.test.ts`) fica ao lado do hook que testa,
-rodado via `node --test` (sem test runner novo).
+**Structure Decision**: Projeto único (Opção 1, sem backend), na raiz do repo
+(sem subpasta `my-project/` — nome genérico do scaffold inicial, removido ao
+subir para o GitHub por não haver outro app no repo). Frontend Vite+React+TS
+já inicializado; a feature adiciona `content/`, `styles/`, `hooks/` e
+`components/` dentro do `src/` existente. Sem diretório `tests/` separado — o
+único teste (`useInView.test.ts`) fica ao lado do hook que testa, rodado via
+`node --test` (sem test runner novo).
 
 ## Interface Contracts
 

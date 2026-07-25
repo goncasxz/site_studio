@@ -24,8 +24,8 @@ implementação e teste independentes de cada uma.
 
 ## Path Conventions
 
-Projeto único: `my-project/src/` (ver `plan.md` → Project Structure). Todos os
-caminhos abaixo são relativos a `my-project/`.
+Projeto único: `src/` na raiz do repo (ver `plan.md` → Project Structure).
+Todos os caminhos abaixo são relativos à raiz do repo.
 
 ---
 
