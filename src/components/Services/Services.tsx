@@ -12,6 +12,7 @@ export function Services() {
         ref={ref}
         className={`services__content${inView ? ' services__content--visible' : ''}`}
       >
+        <p className="services__eyebrow">O que você treina aqui</p>
         <h2 id="services-title" className="services__title">
           Serviços
         </h2>

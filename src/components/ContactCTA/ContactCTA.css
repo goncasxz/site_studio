@@ -23,7 +23,7 @@
 }
 
 .contact-cta:focus-visible {
-  outline: 3px solid var(--color-accent-500);
+  outline: 3px solid var(--color-brass-500);
   outline-offset: 3px;
 }
 

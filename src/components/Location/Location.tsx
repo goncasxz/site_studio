@@ -12,7 +12,8 @@ export function Location() {
         ref={ref}
         className={`location__content${inView ? ' location__content--visible' : ''}`}
       >
-        <Icon name="geo-alt" size={40} className="location__icon" />
+        <Icon name="geo-alt" size={32} className="location__icon" />
+        <p className="location__eyebrow">Visite o estúdio</p>
         <h2 id="location-title" className="location__title">
           Onde estamos
         </h2>

@@ -1,6 +1,6 @@
 .footer {
-  background: var(--color-primary-900);
-  color: var(--color-primary-100);
+  background: var(--color-ink);
+  color: var(--color-harbor-100);
   padding: var(--space-12) var(--space-4);
   text-align: center;
 }
@@ -16,13 +16,14 @@
 
 .footer__name {
   color: var(--color-white);
-  font-weight: 700;
-  font-size: 1.1rem;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.2rem;
   margin: 0;
 }
 
 .footer__meta {
   font-size: 0.85rem;
   margin: 0;
-  opacity: 0.85;
+  opacity: 0.75;
 }

@@ -1,6 +1,6 @@
 .testimonials {
   padding: var(--space-16) var(--space-4);
-  background: var(--color-white);
+  background: var(--color-parchment);
 }
 
 .testimonials__content {
@@ -24,8 +24,8 @@
 
 .testimonials__item {
   position: relative;
-  background: var(--color-primary-100);
-  border: 2px dashed var(--color-primary-300);
+  background: var(--color-harbor-100);
+  border: 2px dashed var(--color-harbor-500);
   border-radius: var(--radius-md);
   padding: var(--space-6);
   text-align: left;
@@ -39,8 +39,8 @@
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  color: var(--color-primary-900);
-  background: var(--color-accent-500);
+  color: var(--color-ink);
+  background: var(--color-brass-500);
   border-radius: var(--radius-pill);
   padding: 2px var(--space-2);
 }

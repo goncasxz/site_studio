@@ -1,7 +1,7 @@
 .location {
   padding: var(--space-16) var(--space-4);
   text-align: center;
-  background: var(--color-primary-100);
+  background: var(--color-parchment);
 }
 
 .location__content {
@@ -24,11 +24,22 @@
 }
 
 .location__icon {
-  color: var(--color-primary-700);
+  color: var(--color-brass-700);
+  margin-bottom: var(--space-1);
+}
+
+.location__eyebrow {
+  margin: 0;
+  color: var(--color-brass-700);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.8rem;
 }
 
 .location__title {
-  font-size: 1.5rem;
+  font-size: 1.6rem;
+  margin: 0 0 var(--space-2);
 }
 
 .location__address {
@@ -36,12 +47,21 @@
 }
 
 .location__link {
-  margin-top: var(--space-2);
+  margin-top: var(--space-3);
+  display: inline-flex;
+  align-items: center;
   font-weight: 700;
-  color: var(--color-primary-700);
-  text-decoration: underline;
+  color: var(--color-harbor-700);
+  border: 1.5px solid var(--color-harbor-700);
+  border-radius: var(--radius-pill);
+  padding: var(--space-2) var(--space-6);
+  text-decoration: none;
+  transition:
+    background var(--transition-fast),
+    color var(--transition-fast);
 }
 
 .location__link:hover {
-  color: var(--color-primary-900);
+  background: var(--color-harbor-700);
+  color: var(--color-white);
 }
