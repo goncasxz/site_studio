@@ -1,0 +1,20 @@
+# Dependencies & build output (per sub-project, mas cobre a raiz também)
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Ferramentas locais / artefatos de sessão — não fazem parte do site
+.claude/
+.playwright-mcp/
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db

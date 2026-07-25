@@ -1,0 +1,28 @@
+.footer {
+  background: var(--color-primary-900);
+  color: var(--color-primary-100);
+  padding: var(--space-12) var(--space-4);
+  text-align: center;
+}
+
+.footer__content {
+  max-width: 480px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.footer__name {
+  color: var(--color-white);
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.footer__meta {
+  font-size: 0.85rem;
+  margin: 0;
+  opacity: 0.85;
+}

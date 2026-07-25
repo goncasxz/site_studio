@@ -1,0 +1,61 @@
+.services {
+  padding: var(--space-16) var(--space-4);
+  background: var(--color-primary-100);
+}
+
+.services__content {
+  max-width: 760px;
+  margin: 0 auto;
+  opacity: 0;
+  transform: translateY(16px);
+  transition:
+    opacity var(--transition-base),
+    transform var(--transition-base);
+}
+
+.services__content--visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.services__title {
+  font-size: 1.75rem;
+  text-align: center;
+  margin-bottom: var(--space-8);
+}
+
+.services__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.services__item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  background: var(--color-white);
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+  box-shadow: var(--shadow-card);
+}
+
+.services__icon {
+  flex-shrink: 0;
+  color: var(--color-whatsapp-dark);
+  margin-top: 2px;
+}
+
+.services__item-title {
+  font-size: 1rem;
+  margin: 0 0 var(--space-1);
+}
+
+.services__item-description {
+  color: var(--color-ink-soft);
+  font-size: 0.9rem;
+  margin: 0;
+}
