@@ -1,6 +1,6 @@
 .differentiators {
   padding: var(--space-16) var(--space-4);
-  background: var(--color-parchment);
+  background: var(--surface-page);
 }
 
 .differentiators__content {
@@ -20,7 +20,7 @@
 
 .differentiators__eyebrow {
   margin: 0 0 var(--space-2);
-  color: var(--color-brass-700);
+  color: var(--accent-brass-text);
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -57,8 +57,8 @@
   border-radius: var(--radius-lg);
   overflow: hidden;
   box-shadow: var(--shadow-photo);
-  border: 6px solid var(--color-white);
-  outline: 1px solid var(--color-parchment-deep);
+  border: 6px solid var(--surface-card);
+  outline: 1px solid var(--border-subtle);
 }
 
 .differentiators__item:nth-child(odd) .differentiators__frame {
@@ -88,7 +88,7 @@
 }
 
 .differentiators__item-description {
-  color: var(--color-ink-soft);
+  color: var(--text-secondary);
   font-size: 0.98rem;
   margin: 0;
 }

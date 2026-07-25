@@ -4,8 +4,20 @@
   preto, acentos em azul das fotos reais) em vez do azul/amarelo genérico
   do flyer. Verde do WhatsApp mantido propositalmente no CTA principal: é a
   cor que o usuário já associa a "abrir uma conversa".
+
+  Duas camadas de tokens:
+  1. Paleta bruta (--color-*): valores fixos, NÃO mudam com o tema. Usados
+     diretamente só onde o elemento é uma "faixa escura" intencional em
+     qualquer tema (Hero sobre foto, Footer) — ali o contraste já é
+     resolvido por design, então não deve reagir a light/dark.
+  2. Tokens semânticos (--surface-*, --text-*, --accent-*): mudam com
+     prefers-color-scheme. Todo componente cujo fundo é a página (card,
+     seção clara) deve usar estes, nunca a paleta bruta, senão o texto
+     "inverte" sem o fundo acompanhar (bug: texto claro em card branco).
 */
 :root {
+  color-scheme: light dark;
+
   --color-ink: #131b28;
   --color-ink-soft: #55627a;
   --color-white: #ffffff;
@@ -29,6 +41,24 @@
 
   --color-whatsapp: #25d366;
   --color-whatsapp-dark: #1da851;
+
+  /* --- Tokens semânticos (tema-reativos) --- */
+  --surface-page: var(--color-parchment);
+  --surface-card: var(--color-white);
+  --surface-sunken: var(--color-parchment-deep);
+  --border-subtle: var(--color-parchment-deep);
+
+  --text-primary: var(--color-ink);
+  --text-secondary: var(--color-ink-soft);
+
+  /* Acentos usados como texto/ícone sobre --surface-card ou --surface-page:
+     precisam de um tom mais claro no escuro para manter contraste (o
+     brass-700/harbor-700 "escuros" só funcionam sobre fundo claro). */
+  --accent-brass-text: var(--color-brass-700);
+  --accent-harbor-text: var(--color-harbor-700);
+  /* Texto sobre um preenchimento na cor de --accent-harbor-text (ex: botão
+     hover) — precisa ser o oposto do --text-primary do tema atual. */
+  --accent-harbor-on-fill: var(--color-white);
 
   --font-display: 'Fraunces', 'Georgia', serif;
   --font-sans:
@@ -60,10 +90,19 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --color-ink: #f3f0e8;
-    --color-ink-soft: #c9cfdb;
-    --color-parchment: #141b27;
-    --color-parchment-deep: #1b2432;
-    --color-harbor-100: #16283a;
+    --surface-page: #141b27;
+    --surface-card: #1d2635;
+    --surface-sunken: #171f2c;
+    --border-subtle: rgba(255, 255, 255, 0.1);
+
+    --text-primary: #f3f0e8;
+    --text-secondary: #c9cfdb;
+
+    --accent-brass-text: #dba861;
+    --accent-harbor-text: #7fb1cf;
+    --accent-harbor-on-fill: #0c1622;
+
+    --shadow-card: 0 10px 24px -12px rgba(0, 0, 0, 0.6);
+    --shadow-photo: 0 16px 32px -16px rgba(0, 0, 0, 0.7);
   }
 }

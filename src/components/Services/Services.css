@@ -1,6 +1,6 @@
 .services {
   padding: var(--space-16) var(--space-4);
-  background: var(--color-parchment-deep);
+  background: var(--surface-sunken);
 }
 
 .services__content {
@@ -20,7 +20,7 @@
 
 .services__eyebrow {
   margin: 0 0 var(--space-2);
-  color: var(--color-brass-700);
+  color: var(--accent-brass-text);
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -47,7 +47,7 @@
   display: flex;
   align-items: flex-start;
   gap: var(--space-4);
-  background: var(--color-white);
+  background: var(--surface-card);
   border-radius: var(--radius-lg);
   padding: var(--space-6);
   box-shadow: var(--shadow-card);
@@ -60,7 +60,7 @@
 
 .services__icon {
   flex-shrink: 0;
-  color: var(--color-brass-700);
+  color: var(--accent-brass-text);
   margin-top: 2px;
 }
 
@@ -72,7 +72,7 @@
 }
 
 .services__item-description {
-  color: var(--color-ink-soft);
+  color: var(--text-secondary);
   font-size: 0.9rem;
   margin: 0;
 }
